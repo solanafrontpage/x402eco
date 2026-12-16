@@ -2625,5 +2625,20 @@
    "eip155:8453"
   ],
   "priceUsd": 0.18
+ },
+ {
+  "name": "Wallet Safety Check",
+  "provider": "Van Born Labs",
+  "category": "Wallet Intelligence",
+  "summary": "Checks a wallet address for sanctions matches, wallet type and risky token approvals before sending funds.",
+  "method": "GET",
+  "url": "https://vanbornlabs.com/api/x402/v1/crypto/wallet-safety",
+  "networks": [
+   "eip155:137",
+   "eip155:42161",
+   "eip155:8453",
+   "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+  ],
+  "priceUsd": 0.01
  }
 ]
